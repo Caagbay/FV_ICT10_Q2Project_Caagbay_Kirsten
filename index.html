@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yellow Submarine Club Check</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+        .navbar-afy {
+    background-color: #260e10;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 2px solid #c69b48;
+    margin-bottom: 35px;
+}
+
+.navbar-afy a {
+    color: #f5e5c5;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.navbar-afy a:hover {
+    color: #e8bd60;
+}
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Fredoka', sans-serif;
+            color: #173c43;
+            background-image: url('https://i.pinimg.com/1200x/d6/38/d5/d638d5e1cc284d1fc2ba95c44d31abdc.jpg') ;
+            background-repeat: no-repeat ;
+            background-size: cover;
+            display: grid;
+            place-items: center;
+            padding: 28px 16px;
+            
+        }
+
+        .scene {
+            width: min(100%, 540px);
+            padding: 28px 22px 24px;
+            text-align: center;
+            background: #fff8df; 
+            border: 4.5px solid #173c43;
+            border-radius: 32px 32px 25px 25px;
+    
+        }
+
+
+
+        
+        h1 {
+            margin: 0;
+            font-size: clamp(29px, 7vw, 43px);
+            line-height: 1.05;
+            letter-spacing: 1px;
+            color: #087e8b;
+            text-shadow: 2px 2px 0 #ffd447;
+        }
+
+        .subtitle {
+            margin: 10px auto 20px;
+            max-width: 340px;
+            line-height: 1.45;
+            font-size: 15px;
+        }
+
+        .submarine {
+            display: inline-block;
+            margin: 0 4px;
+            font-size: 24px;
+        }
+
+        .form-card {
+            padding: 20px;
+            text-align: left;
+            background: #d9f3e8;
+            border: #087e8b;
+            border-radius: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 0 0 6px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 14px;
+            margin-bottom: 14px;
+            font: inherit;
+            color: #173c43;
+            background: #fffefa;
+            border: 2px solid #80c9bd;
+            border-radius: 12px;
+            outline: none;
+        }
+
+    
+
+        button {
+
+            width: 100%;
+            padding: 13px 16px;
+            font: inherit;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #173c43;
+            background: #ffd447;
+            border: 3px solid #173c43;
+            border-radius: 14px;
+            box-shadow: 0 5px 0 #173c43;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+
+        button:hover {
+            box-shadow: 0 3px 0 #173c43;
+        }
+
+        button:active {
+            box-shadow: none;
+        }
+
+        #result {
+            min-height: 58px;
+            margin-top: 18px;
+            padding: 14px;
+            display: grid;
+            place-items: center;
+            background: #ffffff;
+            border: 2px solid #f0d87e;
+            border-radius: 15px;
+            font-size: 15px;
+            line-height: 1.45;
+        }
+
+        .tiny-note {
+            margin: 17px 0 0;
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #50777a;
+        }
+
+    </style>
+</head>
+<nav class="navbar-afy">
+    <a href="index.html">Home</a>
+    <a href="element.html">Element Checker</a>
+    <a href="clubs.html">School Clubs</a>
+    <a href="about.html">Meet the Creator</a>
+</nav>
+<body>
+
+
+    <main class="scene">
+
+        <div class="sun">☀</div>
+
+        <p class="eyebrow">All aboard!</p>
+
+        <h1>Yellow Submarine<br>Club Check</h1>
+
+        <p class="subtitle">
+            <span class="submarine">⊹ ࣪ ﹏𓊝﹏𓂁﹏⊹ ࣪ ˖</span>
+            Enter your name and see if you're on our
+            little list of Fab Four friends!
+        </p>
+
+        <section class="form-card">
+
+            <label for="fname">First Name</label>
+            <input
+                id="fname"
+                type="text"
+                placeholder="input first name"
+                autocomplete="given-name"
+            >
+
+            <label for="lname">Last Name</label>
+            <input
+                id="lname"
+                type="text"
+                placeholder="input surname"
+                autocomplete="family-name"
+            >
+
+            <button id="btn-submit" type="button">
+                CHECK MY NAME ⋆˚꩜｡
+            </button>
+
+        </section>
+
+        <div id="result" role="status" aria-live="polite">
+            Your message will pop up here, sailor! ;>
+        </div>
+
+        <p class="tiny-note">
+            A LITTLE HELP FROM OUR FRIENDS · YELLOW SUBMARINE CLUB · MADE BY KIRSTEN CAAGBAY 10-R
+        </p>
+
+    </main>
+
+    <script type="py" src="./main.py"></script>
+
+</body>
+</html>

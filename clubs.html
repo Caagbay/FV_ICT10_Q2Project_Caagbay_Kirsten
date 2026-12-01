@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <title>ICT 10</title>
+
+    <style>
+
+        .navbar-afy {
+    background-color: #260e10;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 2px solid #c69b48;
+    margin-bottom: 35px;
+}
+
+.navbar-afy a {
+    color: #f5e5c5;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.navbar-afy a:hover {
+    color: #e8bd60;
+}
+        body {
+            background-image: url("https://i.pinimg.com/1200x/5b/1a/e3/5b1ae3f4b6d13fbc70a2475fc4f820aa.jpg") ;
+            background-repeat: no-repeat;
+            background-size: cover; 
+            color: white;
+            font-family: monospace;
+            padding: 30px;
+            
+        }
+
+        h1 {
+            font-size: 22px;
+        }
+
+        input {
+            display: block;
+            width: 95%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 16px;
+            cursor: pointer;
+            background: #000000;
+            color: white;
+            border: 1px solid white;
+            border-radius: 5px;
+        }
+
+        #output1 {
+            background: 
+            #0d0c0c;
+            padding: 15px;
+            margin-top: 20px;
+            line-height: 1.5;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<nav class="navbar-afy">
+    <a href="index.html">Home</a>
+    <a href="element.html">Element Checker</a>
+    <a href="clubs.html">School Clubs</a>
+    <a href="about.html">Meet the Creator</a>
+</nav>
+<body>
+    <h1>ADD NEW CLUB MEMBERS:</h1>
+
+    
+    <input type="text" id="first" placeholder="First name...">
+    <input type="text" id="last" placeholder="Surname...">
+
+    
+    <button py-click="getData">Submit</button>
+
+
+    <div id="output1"></div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>

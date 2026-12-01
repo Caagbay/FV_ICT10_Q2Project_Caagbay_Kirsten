@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Non-Metal Elements Finder</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <style>
+            
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .navbar-afy {
+    background-color: #260e10;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 2px solid #c69b48;
+    margin-bottom: 35px;
+}
+
+.navbar-afy a {
+    color: #f5e5c5;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.navbar-afy a:hover {
+    color: #e8bd60;
+}
+
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            background-image: url('https://i.pinimg.com/1200x/09/70/b0/0970b0453a5ceb8aecb6f317d0eb92c9.jpg');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(95, 81, 150, 0.15);
+        }
+
+        .header {
+            background-color: purple;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        .header p {
+            margin-bottom: 0;
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 25px;
+        }
+
+        .instructions {
+            background: #e8f5ff;
+            border-left: 5px solid purple;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 2px solid #ddd9f5;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+            color: #514b70;
+        }
+
+        input:focus {
+            border-color: purple;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 13px;
+            border: none;
+            border-radius: 10px;
+            background: #8E1EA2;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #8E1EA2;
+        }
+
+        .result {
+            margin-top: 25px;
+            background:white;
+            border-radius: 12px
+            padding: 18px;
+            border-left: 5px solid purple;
+            line-height: 1.9;
+        }
+
+        .result h3 {
+            margin-top: 0;
+            color: #8E1EA2;
+        }
+
+        .footer {
+            text-align: center;
+            background: #faf9ff;
+            padding: 15px;
+            font-size: 12px;
+            color: purple;
+        }
+
+        .hint {
+            font-size: 12px;
+            color: #9992b9;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<nav class="navbar-afy">
+    <a href="index.html">Home</a>
+    <a href="element.html">Element Checker</a>
+    <a href="clubs.html">School Clubs</a>
+    <a href="about.html">Meet the Creator</a>
+</nav>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>⚛🧪⋆ ༘🔬₊  Non-Metal Elements</h1>
+            <p>Periodic Table Information Finder</p>
+        </div>
+
+        <div class="content">
+
+            <div class="instructions">
+                <b>Instructions:</b><br>
+                Enter the symbol of a non-metal element
+                (Example: H, O, Cl, Ne, Xe).
+            </div>
+
+            <label for="Element1">⌕ Element Symbol</label>
+
+            <input type="text" id="Element1"
+                   placeholder="Enter element symbol...">
+
+            <p class="hint"> Find information about your chosen element! ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ </p>
+
+            <button py-click="search_element">
+                Check Details !
+            </button>
+
+            <div class="result">
+                <h3> Search Result</h3>
+
+                <p><b>Symbol:</b> <span id="symbol">-</span></p>
+                <p><b>Element:</b> <span id="name">-</span></p>
+                <p><b>Atomic Number:</b> <span id="number">-</span></p>
+                <p><b>Atomic Mass:</b> <span id="mass">-</span></p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            ˚⋆ 𖠞 ｡⋆⌬˚ Skills Test • 2nd Quarter • ICT 10 
+        </div>
+
+    </div>
+
+    <script type="py" src="main.py"></script>
+
+</body>
+</html>
